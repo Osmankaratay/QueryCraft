@@ -1,0 +1,23 @@
+{
+  "packageId": "com.querycraft.sqlacademy.twa",
+  "host": "ais-pre-zncnf2u3xyyzfpchbuxvuw-76560150298.europe-west2.run.app",
+  "name": "QueryCraft SQL Academy",
+  "launcherName": "QueryCraft",
+  "display": "standalone",
+  "themeColor": "#0284C7",
+  "navigationColor": "#0F172A",
+  "backgroundColor": "#0F172A",
+  "enableNotifications": false,
+  "startUrl": "/",
+  "iconUrl": "https://ais-pre-zncnf2u3xyyzfpchbuxvuw-76560150298.europe-west2.run.app/pwa-512x512.png",
+  "maskableIconUrl": "https://ais-pre-zncnf2u3xyyzfpchbuxvuw-76560150298.europe-west2.run.app/pwa-maskable-512x512.png",
+  "monochromeIconUrl": "https://ais-pre-zncnf2u3xyyzfpchbuxvuw-76560150298.europe-west2.run.app/pwa-192x192.png",
+  "appVersionName": "1.0.0",
+  "appVersionCode": 1,
+  "signingKey": {
+    "path": "./android.keystore",
+    "alias": "querycraft"
+  },
+  "orientation": "default",
+  "fallbackType": "customtabs"
+}

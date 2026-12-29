@@ -1,0 +1,17 @@
+{
+  "name": "querycraft-android-capacitor",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Offline standalone Android APK wrapper for QueryCraft SQL Academy via Capacitor",
+  "scripts": {
+    "cap:init": "npx cap add android",
+    "cap:sync": "npx cap sync android",
+    "apk:debug": "cd android && ./gradlew assembleDebug",
+    "apk:release": "cd android && ./gradlew assembleRelease"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/cli": "^6.1.2",
+    "@capacitor/core": "^6.1.2"
+  }
+}

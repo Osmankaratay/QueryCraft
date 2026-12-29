@@ -1,0 +1,16 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+.aistudio/
+.antigravity/
+packaging/windows-electron/node_modules/
+packaging/windows-electron/dist/
+packaging/windows-electron/dist-web/
+packaging/android-native/.build/
+packaging/windows-native/.build/
+packaging/output/*.exe
+public/querycraft-windows*.exe

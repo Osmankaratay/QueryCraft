@@ -1,0 +1,36 @@
+{
+  "name": "querycraft-desktop",
+  "version": "1.0.0",
+  "description": "Offline Windows desktop app for QueryCraft SQL Academy",
+  "main": "main.cjs",
+  "scripts": {
+    "start": "electron .",
+    "build:win": "electron-builder --win nsis portable"
+  },
+  "build": {
+    "appId": "com.querycraft.sqlacademy",
+    "productName": "QueryCraft SQL Academy",
+    "files": [
+      "main.cjs",
+      "dist-web/**/*",
+      "!dist-web/**/*.apk",
+      "!dist-web/**/*.exe",
+      "!dist-web/**/*.idsig"
+    ],
+    "win": {
+      "target": [
+        "nsis",
+        "portable"
+      ],
+      "icon": "../../public/pwa-512x512.png"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true
+    }
+  },
+  "devDependencies": {
+    "electron": "^35.0.0",
+    "electron-builder": "^26.0.12"
+  }
+}

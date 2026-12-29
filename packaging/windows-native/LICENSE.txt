@@ -1,0 +1,19 @@
+QueryCraft SQL Academy — Offline Desktop Edition
+Copyright (c) QueryCraft SQL Academy
+
+End-User License & Offline Capabilities Summary:
+
+1. Standalone Offline Engine
+   This package installs QueryCraft SQL Academy for Windows (x64),
+   including an embedded local HTTP runtime, SQLite WebAssembly engine,
+   interactive SQL lessons, SQL Cheat Sheet, 36 graded challenges,
+   150 engineering SQL tickets, live SQL linter,
+   6 seeded multi-table datasets (6 tables each), and D3.js Execution Plan Visualizer.
+
+2. Local Storage & Privacy
+   All queries, schema experiments, XP, badges, and learner profiles
+   run locally on your machine with zero telemetry or external tracking.
+
+3. Free Educational & Personal Use
+   Permission is granted to install and run QueryCraft SQL Academy on
+   personal and educational Windows 10/11 workstations.
