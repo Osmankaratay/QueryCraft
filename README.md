@@ -13,6 +13,14 @@ QueryCraft is a 100% client-side, offline-first SQL learning platform powered by
 - **Local-First Persistence & Backup**: All XP, streaks, badges, and custom scenarios save directly to your browser with one-click JSON export and import.
 - **Bilingual (EN / TR) & Installable**: Full English and Turkish localization, offline PWA support, plus standalone Windows `.exe` and Android `.apk` releases.
 
+## Feedback & Contributions
+
+QueryCraft is actively evolving, and **your feedback directly shapes what gets built next!**
+
+- Found a bug, confusing lesson, or tricky edge case? **[Open an Issue →](https://github.com/Osmankaratay/QueryCraft/issues/new)**
+- Have an idea for a new SQL dataset, engineering ticket, or feature? Share it in **[GitHub Issues](https://github.com/Osmankaratay/QueryCraft/issues)** or submit a Pull Request.
+- If QueryCraft helped you learn or sharpen your SQL skills, a ⭐ on the repo helps more learners discover it!
+
 ## Run Locally
 
 **Prerequisites:** Node.js 18+
